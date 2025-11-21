@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos Visuales | English Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">English Explorer</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="search.html">Buscar Temas</a>
+            <a href="resources.html" class="active">Recursos Visuales</a>
+            <a href="about.html">Sobre el Autor</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <main class="container resources-page">
+            <h2>🖼️ Galería de Infografías Claras</h2>
+            <p class="intro-text" style="text-align:center; color:var(--gris-oscuro);">¡Aprender es más fácil con una buena imagen! Haz clic en una tarjeta para ver la infografía en detalle.</p>
+
+            <section id="resourceCardsGrid">
+                <p id="loadingResources" style="text-align:center;">Cargando galería...</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- ********** ESTRUCTURA DEL MODAL AÑADIDA ********** -->
+    <div id="visualModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modalTitle">Título del Recurso</h3>
+            <div id="modalBody">
+                <!-- Aquí se cargará la imagen grande y la descripción -->
+            </div>
+            <p id="modalTags" class="tags-modal"></p>
+        </div>
+    </div>
+    <!-- ************************************************* -->
+
+    <script src="js/app.js"></script>
+    <footer>
+        <p>Visualiza y memoriza - El poder de los esquemas</p>
+    </footer>
+</body>
+</html>

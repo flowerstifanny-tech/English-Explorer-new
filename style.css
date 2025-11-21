@@ -1,0 +1,329 @@
+/* Importamos fuentes originales: Pacifico para títulos, Poppins para cuerpo */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700;800&display=swap');
+
+/* Paleta de colores celestes, claros y vibrantes */
+:root {
+    --celeste-fondo: #f0f8ff;      /* Blanco Niebla / Fondo muy claro */
+    --celeste-principal: #00bcd4;  /* Cian Vibrante (Acento/Botones) */
+    --celeste-suave: #80deea;      /* Azul Claro (Fondos secundarios) */
+    --celeste-oscuro: #00838f;     /* Para contraste y texto importante */
+    --blanco-puro: #ffffff;        /* Para tarjetas y navegación */
+    --gris-oscuro: #37474f;        /* Para texto principal (legible) */
+    --sombra-celestial: 0 10px 20px rgba(0, 188, 212, 0.2); /* Sombra con toque azul */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; 
+    background-color: var(--celeste-fondo); /* Fondo muy claro y suave */
+    color: var(--gris-oscuro);
+    line-height: 1.6;
+}
+
+.main-content {
+    background-color: var(--blanco-puro); /* Contenido principal en blanco para contraste nítido */
+    min-height: calc(100vh - 100px);
+    padding-top: 30px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+a {
+    color: var(--celeste-principal);
+    text-decoration: none;
+    transition: color 0.3s, opacity 0.3s;
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--celeste-oscuro);
+    opacity: 0.9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Header y Navegación (Limpios y contrastantes) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--blanco-puro);
+    padding: 15px 50px;
+    box-shadow: var(--sombra-celestial);
+    border-bottom: 5px solid var(--celeste-principal);
+}
+
+.logo {
+    font-family: 'Pacifico', cursive; /* Toque original y distintivo */
+    font-size: 2.5em;
+    color: var(--celeste-oscuro);
+}
+
+.navbar nav a {
+    margin-left: 25px;
+    color: var(--gris-oscuro);
+    padding-bottom: 5px;
+    border-bottom: 3px solid transparent;
+    font-weight: 600;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--celeste-principal);
+    border-bottom: 3px solid var(--celeste-principal);
+}
+
+/* Títulos */
+h1, h2, h3 {
+    color: var(--gris-oscuro);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+h2 {
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--celeste-principal);
+    font-family: 'Poppins', sans-serif; /* Títulos secundarios más limpios */
+}
+
+/* Tarjetas (Cards - Diseño 3D suave) */
+.card, .resource-card, .result-card {
+    background-color: var(--blanco-puro);
+    padding: 30px;
+    border-radius: 15px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--celeste-suave);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer; /* Añadido para indicar que es clickeable */
+}
+
+.card:hover, .resource-card:hover, .result-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-celestial); 
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, var(--celeste-suave), var(--celeste-principal));
+    color: var(--blanco-puro);
+    border-radius: 20px;
+    margin-bottom: 50px;
+    box-shadow: var(--sombra-celestial);
+}
+
+.hero h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 4em;
+    color: var(--blanco-puro); 
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.cards-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Búsqueda */
+.search-box-container {
+    display: flex;
+    max-width: 700px;
+    margin: 40px auto;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 3px solid var(--celeste-suave);
+}
+
+#searchInput {
+    flex-grow: 1;
+    padding: 18px 25px;
+    border: none;
+    font-size: 1.1em;
+    outline: none;
+    color: var(--gris-oscuro);
+}
+
+.search-box-container button {
+    background-color: var(--celeste-principal);
+    color: var(--blanco-puro);
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.search-box-container button:hover {
+    background-color: var(--celeste-oscuro);
+    transform: scale(1.02);
+}
+
+.results-container {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.result-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 3px solid var(--celeste-principal);
+}
+
+#resourceCardsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.resource-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 3px solid var(--celeste-suave);
+}
+
+/* About Page Specific */
+.author-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.author-image-placeholder {
+    height: 200px;
+    width: 200px;
+    background-color: var(--celeste-suave);
+    border-radius: 50%; /* Círculo perfecto */
+    margin: 0 auto 20px auto;
+    display: block;
+    overflow: hidden;
+    border: 5px solid var(--celeste-principal);
+}
+.message-section {
+    padding: 30px;
+    border-radius: 15px;
+    background-color: var(--celeste-fondo);
+    border: 2px dashed var(--celeste-principal);
+}
+
+
+/* Footer (Limpieza y elegancia) */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--celeste-oscuro); 
+    color: var(--blanco-puro);
+    font-size: 0.9em;
+    margin-top: 40px;
+    font-weight: 600;
+    box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ********** ESTILOS DEL MODAL ********** */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed; /* Posición fija */
+    z-index: 1000; /* Siempre encima */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Permite scroll si el contenido es grande */
+    background-color: rgba(0, 0, 0, 0.8); /* Fondo oscuro semitransparente */
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: var(--blanco-puro);
+    margin: 5% auto; /* 5% desde arriba y centrado */
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%; /* Ancho en pantalla pequeña */
+    max-width: 900px; /* Ancho máximo en escritorio */
+    box-shadow: var(--sombra-celestial);
+    position: relative;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.close-button {
+    color: var(--gris-oscuro);
+    float: right;
+    font-size: 40px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: var(--celeste-principal);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#modalBody img {
+    max-width: 100%; /* Asegura que la imagen no se desborde */
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 5px solid var(--celeste-suave);
+}
+
+.tags-modal {
+    color: var(--celeste-oscuro);
+    font-style: italic;
+    font-weight: 600;
+    margin-top: 15px;
+    text-align: center;
+}
+/* ******************************************* */
+
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    .author-info-grid {
+        grid-template-columns: 1fr;
+    }
+    .search-box-container {
+        flex-direction: column;
+    }
+    .search-box-container button {
+        width: 100%;
+        border-radius: 0 0 30px 30px;
+    }
+    #searchInput {
+        border-radius: 30px 30px 0 0;
+    }
+}

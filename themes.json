@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "keyword": "verbos",
+        "title": "Tiempos Verbales Esenciales",
+        "description": "Una guía clara y concisa sobre cómo y cuándo usar los tiempos verbales más importantes en inglés, como el Presente Perfecto y el Pasado Simple.",
+        "image": "img/tenses.png",
+        "tags": ["gramática", "verbos", "tiempos", "perfecto", "simple"],
+        "is_visual_resource": false
+    },
+    {
+        "id": 2,
+        "keyword": "estructura",
+        "title": "Estructura de Oraciones Básicas",
+        "description": "Aprende el orden correcto de las palabras: Sujeto, Verbo, Objeto y Adjetivos. Fundamental para construir frases correctas.",
+        "image": "img/structure.png",
+        "tags": ["gramática", "estructuras", "oraciones", "básico"],
+        "is_visual_resource": false
+    },
+    {
+        "id": 3,
+        "keyword": "modismos",
+        "title": "Modismos y Frases Comunes (Idioms)",
+        "description": "Descubre el significado real de las frases hechas en inglés que no son literales. ¡Te ayudarán a sonar como un nativo!",
+        "image": "img/idioms.png",
+        "tags": ["vocabulario", "expresiones", "idioms", "fluidez"],
+        "is_visual_resource": true
+    },
+    {
+        "id": 4,
+        "keyword": "preposiciones",
+        "title": "Preposiciones de Lugar y Tiempo: IN, ON, AT",
+        "description": "Visualiza el uso correcto de las preposiciones más confusas: 'in', 'on' y 'at' para tiempo y lugar.",
+        "image": "img/prepositions.png",
+        "tags": ["gramática", "vocabulario", "uso"],
+        "is_visual_resource": true
+    },
+    {
+        "id": 5,
+        "keyword": "phrasal verbs",
+        "title": "Verbos Frasales Comunes (Phrasal Verbs)",
+        "description": "Esquemas visuales sobre los phrasal verbs más usados en el día a día: 'put up with', 'take off', etc.",
+        "image": "img/phrasals.png",
+        "tags": ["verbos", "phrasal", "vocabulario", "intermedio"],
+        "is_visual_resource": true
+    },
+    {
+        "id": 6,
+        "keyword": "conectores",
+        "title": "Conectores Lógicos (Linking Words)",
+        "description": "Infografía con los conectores más útiles para mejorar la fluidez y la redacción de ensayos: 'However', 'Therefore', 'Although'.",
+        "image": "img/connectors.png",
+        "tags": ["redacción", "conectores", "gramática", "fluidez"],
+        "is_visual_resource": true
+    },
+    {
+        "id": 7,
+        "keyword": "pronunciacion",
+        "title": "Fundamentos de la Pronunciación (Phonetics)",
+        "description": "Guía básica de los símbolos fonéticos más comunes y los sonidos difíciles del inglés.",
+        "image": "img/phonetics.png",
+        "tags": ["pronunciación", "fonética", "básico", "audio"],
+        "is_visual_resource": false
+    },
+    {
+        "id": 8,
+        "keyword": "cognados falsos",
+        "title": "Errores Comunes: False Cognates",
+        "description": "Lista de palabras que se parecen al español pero tienen significados diferentes (False Friends).",
+        "image": "img/false_friends.png",
+        "tags": ["vocabulario", "errores", "falsos amigos"],
+        "is_visual_resource": false
+    }
+]

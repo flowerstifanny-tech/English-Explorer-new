@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Temas | English Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">English Explorer</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="search.html" class="active">Buscar Temas</a>
+            <a href="resources.html">Recursos Visuales</a>
+            <a href="about.html">Sobre el Autor</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <main class="container search-page">
+            <h2>🔎 ¡Busca lo que Necesitas!</h2>
+            <div class="search-box-container">
+                <!-- Se conecta con app.js -->
+                <input type="text" id="searchInput" placeholder='Escribe "verbos", "modismos" o "estructura"...'>
+                <button id="searchButton">BUSCAR</button>
+            </div>
+            
+            <p id="noResultsText" style="text-align:center; color: var(--gris-suave); margin-top: -20px;">Cargando todos los temas...</p>
+
+            <div id="searchResults" class="results-container">
+                <!-- Los resultados aparecerán aquí, o el mensaje de error si falla el JSON -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Enlace a la lógica funcional -->
+    <script src="js/app.js"></script>
+    <footer>
+        <p>Búsqueda Funcional - Powered by data/themes.json</p>
+    </footer>
+</body>
+</html>
